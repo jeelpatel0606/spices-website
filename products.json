@@ -1,0 +1,50 @@
+[
+  {
+    "id": "s1",
+    "name": "Madras Curry Powder",
+    "description": "Fragrant blend with coriander, cumin, turmeric and fenugreek. Perfect for stews and curries.",
+    "price": "4.50",
+    "unit": "50g",
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=3f3b0b9f7f8a1d4b0d5e7f6b8b2a6a2d"
+  },
+  {
+    "id": "s2",
+    "name": "Sichuan Peppercorns",
+    "description": "Citrusy, numbing peppercorns that brighten Asian dishes and marinades.",
+    "price": "6.00",
+    "unit": "40g",
+    "image": "https://images.unsplash.com/photo-1523986371872-9d3ba2e2f642?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=9e9b6c9d7af2b2b3f3c8f5f0a4f7a7c8"
+  },
+  {
+    "id": "s3",
+    "name": "Smoked Paprika",
+    "description": "Sweet and smoky — excellent on roasted vegetables and grilled meats.",
+    "price": "3.75",
+    "unit": "50g",
+    "image": "https://images.unsplash.com/photo-1604908176468-3c7b2b3a2e4b?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=7f7a6b6c6d6e6f6a6b6c6d6e6f6a6b6c"
+  },
+  {
+    "id": "s4",
+    "name": "Whole Cinnamon Sticks",
+    "description": "Aromatic cassia cinnamon sticks sourced from small farms.",
+    "price": "5.00",
+    "unit": "30g",
+    "image": "https://images.unsplash.com/photo-1572441710317-6c9a4c6d7a6b?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=4b4c4d4e4f404142434445464748494a"
+  },
+  {
+    "id": "s5",
+    "name": "Black Cardamom",
+    "description": "Smoky, robust pods used in slow-cooked dishes and biryanis.",
+    "price": "7.25",
+    "unit": "25g",
+    "image": "https://images.unsplash.com/photo-1522770179533-24471fcdba45?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=aaabbbcccdddeeefff11122233344455"
+  },
+  {
+    "id": "s6",
+    "name": "Turmeric Root Powder",
+    "description": "Bright, earthy turmeric powder for curries, golden lattes and marinades.",
+    "price": "2.90",
+    "unit": "50g",
+    "image": "https://images.unsplash.com/photo-1601564263322-3aee0a4d4b2f?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=99887766554433221100aabbccddeeff"
+  }
+]
